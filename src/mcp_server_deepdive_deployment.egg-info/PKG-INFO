@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: mcp-server-deepdive-deployment
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: fastmcp>=2.13.1
+Requires-Dist: mcp[cli]>=1.22.0
+
+# Installation Steps
+
+To install the `add_tool` MCP server, run the following command:
+
+```json
+{
+  "mcpServers": {
+    "add_tool": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/Ramakrishna-Gedala/mcp-server-deepdive-deployment.git@main",
+        "mcp-server"
+      ]
+    }
+  }
+}
+```
+
+This will fetch and set up the `mcp-server` from the specified GitHub repository.
